@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172337">
+  <title>Bulletin</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./assets/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./">📌 Bulletin</a>
+    <span class="header-note">Encrypted message archive</span>
+  </header>
+
+  <main class="container">
+    <section id="list-view">
+      <div class="intro">
+        <p class="eyebrow">A LITTLE SPACE FOR MESSAGES</p>
+        <h1>Bulletin</h1>
+        <p class="muted">Choose a message to read it. Each message may have its own passphrase.</p>
+      </div>
+      <p id="list-status" class="status" role="status">Loading messages…</p>
+      <ul id="message-list" class="message-list"></ul>
+    </section>
+
+    <section id="reader-view" hidden>
+      <button id="back-button" class="back-button" type="button">← All messages</button>
+      <div class="reader-heading">
+        <p class="eyebrow">ENCRYPTED MESSAGE</p>
+        <h1 id="message-title">Message</h1>
+      </div>
+
+      <form id="decrypt-form" class="panel">
+        <label for="passphrase">Passphrase</label>
+        <div class="input-row">
+          <input id="passphrase" name="passphrase" type="password"
+                 autocomplete="off" spellcheck="false"
+                 placeholder="Enter the message passphrase" required>
+          <button id="toggle-passphrase" class="icon-button" type="button"
+                  aria-label="Show passphrase">Show</button>
+        </div>
+        <button class="primary-button" type="submit">Unlock message</button>
+        <p id="decrypt-status" class="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <article id="message-content" class="message-content" hidden>
+        <div class="message-content-label">MESSAGE</div>
+        <pre id="plaintext"></pre>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">Messages are decrypted locally in your browser.</footer>
+</body>
+</html>
