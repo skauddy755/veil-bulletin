@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "cipher": "AES-256-GCM",
+  "kdf": "PBKDF2-SHA256",
+  "iterations": 600000,
+  "salt": "448w1b+J24yHtE1RelCDCQ==",
+  "iv": "idbxCnH9w+JygSnx",
+  "ciphertext": "LlM3lHDOZb47P/als/gBZIsETZtlH9EUYuelsnCNUMR0lCV+BWX+0rdqIVyos3KR/GG8q5KMDPYAARrY805xFzrhkSM+Jjri4xxYXrgD7/+gLhnsPhrQL7r0jbzBmqOTs/C82QBDYy9/tgs901YY+z7ElYvGh10Zh/plrew018qO7TCvppoSwYMsCgpcwbtiU0f9KiiISITSLhtyLeQTKqNBGfAIpNKMr7eYDBhDrEv1RumjMeqCz/1rprDIEbs0p4kVzUd2F/QT3/2VZNi/fHI26CkCpWROQAWIVBpYMGqmudlm5JFaR49BBkgWZNa2UjxrFns5pJ8B6FnEAOZAMaqspGBnvRudkJxixRMEeGzZon5I23jrga0y8IKaSquYixqt8bAcHj61dapfg4aW66voaDIkI8ShNc++jJMDLhs3IWfxPrX10ecICbfVZndyeAXhvcYgYuyrz+B+h4armH1jQlXo9EVn7CnCoBiyRxJzPlxnwErrMOF0cskpADgI+AxgYK92jNhgUby9OqT9qNh6tJvqm0mZ6vi5eRSiOGRIaM1+fN/pF3mg1NXxVLcknG3G+mdrWf1CeFaJcO+B/D262/7cVdrd6c9o3Fq34BuQ1fSlPbRvRuKwsHgH4Cb+5ZBOAo43iNu2CT+qLB28zjCI4qpiJBJ4XPJwSOWT"
+}
